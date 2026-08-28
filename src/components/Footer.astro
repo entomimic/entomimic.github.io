@@ -18,15 +18,33 @@ const currentYear = new Date().getFullYear();
   {...attrs}
 >
   <div
-    class="border-border flex flex-col items-center justify-between border-t py-6 sm:flex-row-reverse sm:py-4"
+    class="border-border my-2 flex flex-col leading-tight items-center sm:text-left justify-between border-t py-6 sm:flex-row-reverse sm:py-4"
   >
     <Socials />
-    <div class="my-2 flex flex-col items-center whitespace-nowrap sm:flex-row">
-      <span>{t.footer.copyright} &#169; 2023 - {currentYear}</span>
-      <span class="hidden sm:inline">&nbsp;|&nbsp;</span>
-      <span>{t.footer.allRightsReserved}&nbsp;</span>
-      <span><a href = "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en" target="_blank" rel="noopener noreferrer" class="underline hover: opacity-90 transition-opacity">
-      CC BY-NC-SA 4.0</a>.</span>
+    <div class="flex flex-col flex-warp sm:flex-col">
+      <p class="m-4 my-0">
+        <span>{t.footer.copyright} &#169; 2023 - {currentYear}</span>
+        <span class="hidden sm:inline">&nbsp;|&nbsp;</span>
+        <span>{t.footer.allRightsReserved}&nbsp;</span>
+        <span>
+          <a href = "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en" target="_blank" rel="noopener noreferrer" class="underline hover: opacity-90 transition-opacity">
+            CC BY-NC-SA 4.0
+          </a>.
+        </span>
+      </p>
+      <p class="m-4 my-3">
+        <span class="flex-warp hidden sm:inline ">
+          Built with&nbsp; 
+          <a href = "https://astro.build/" target="_blank" rel="noopener noreferrer" class="underline hover: opacity-90 transition-opacity">
+            Astro
+          </a>
+          &nbsp;with the&nbsp; 
+          <a href = "https://github.com/satnaing/astro-paper" target="_blank" rel="noopener noreferrer" class="underline hover: opacity-90 transition-opacity">
+            AstroPaper
+          </a> 
+          &nbsp;theme.
+        </span>
+      </p>
     </div>
   </div>
 </footer>
