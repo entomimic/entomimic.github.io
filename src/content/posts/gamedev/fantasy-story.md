@@ -5,11 +5,13 @@ pubDatetime: 2026-11-14T08:27:43+00:00
 slug: the-silver-land
 featured: true
 draft: false
-ogImage: "default-og.jpg"
+ogImage: "https://pub-0f75c87e0d474ead92a00ab2ff32da7b.r2.dev/post/medieval/medieval.jpg"
 tags:
   - Game Dev
 description: The Ant Game development has been paused
 ---
+
+<img src="https://pub-0f75c87e0d474ead92a00ab2ff32da7b.r2.dev/post/medieval/medieval.jpg" alt="Mise" style="opacity: 0.9; transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.85'" />
 
 Dec 13, 2026, A Colder Warm Day
 

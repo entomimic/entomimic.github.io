@@ -5,7 +5,7 @@ pubDatetime: 2026-12-13T14:11:43+00:00
 slug: medieval-info-sources
 featured: true
 draft: false
-ogImage: https://pub-0f75c87e0d474ead92a00ab2ff32da7b.r2.dev/post/medieval/medieval.jpg
+ogImage: "https://pub-0f75c87e0d474ead92a00ab2ff32da7b.r2.dev/post/medieval/medieval.jpg"
 tags:
   - Game Dev
 description: :)
